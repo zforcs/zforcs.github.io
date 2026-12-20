@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久澡婷婷姐_社区洗浴生活指南_邻里温泉日常</title>
+<meta name="description" content="久久澡婷婷姐是社区公共洗浴品牌官网，提供泡池、桑拿、搓背、儿童戏水与会员权益说明；页面汇集久久澡婷婷姐久久摸相关资讯、常见问题与到店须知，方便居民安排洗浴与休憩时间。">
+<meta name="keywords" content="久久澡婷婷姐,久久澡婷婷姐久久摸,社区洗浴,公共澡堂,桑拿汗蒸">
+<link rel="canonical" href="https://www.jiujiuzao-tingtingjie.example/">
+<meta property="og:title" content="久久澡婷婷姐_社区洗浴生活指南_邻里温泉日常">
+<meta property="og:description" content="久久澡婷婷姐是社区公共洗浴品牌官网，提供泡池、桑拿、搓背、儿童戏水与会员权益说明；页面汇集久久澡婷婷姐久久摸相关资讯、常见问题与到店须知，方便居民安排洗浴与休憩时间。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#15696b;
+  --brand-2:#1f9490;
+  --brand-3:#7fc9c2;
+  --ink:#172b2f;
+  --ink-2:#3d5559;
+  --line:#cfe2e2;
+  --bg:#f1f8f8;
+  --bg-2:#e4f1f0;
+  --warm:#e6916a;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,64,66,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.85;font-size:16px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:#0e2e30}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--warm));z-index:999;transition:width .12s linear}
+
+/* 头部 */
+.site-header{position:sticky;top:0;z-index:80;background:rgba(241,248,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{max-width:var(--maxw);margin:0 auto;padding:10px 1.2rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.logo{font-size:1.28rem;font-weight:800;color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--warm));box-shadow:0 0 0 4px rgba(31,148,144,.14)}
+.site-nav{margin-left:auto}
+.site-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.site-nav a{display:block;padding:.45rem .75rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.94rem}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--bg-2);color:var(--brand);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:1rem;color:var(--brand);font-weight:700}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0f5557 0%,var(--brand) 45%,#1c8d88 100%);color:#eafaf8}
+.hero::after{content:"";position:absolute;inset:auto -10% -55% 55%;height:120%;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(230,145,106,.35),transparent 65%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;padding:4.2rem 1.2rem 3.4rem;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd9c2}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:#d3f1ee;margin:0 0 1.6rem;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;border:2px solid transparent;transition:.2s ease;font-size:.96rem}
+.btn-primary{background:var(--warm);color:#3a1a0c}
+.btn-primary:hover{background:#f0a37f;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#eafaf8}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.16)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin:2rem 0 0;padding:0;list-style:none}
+.stats li{min-width:110px}
+.stats strong{display:block;font-size:1.5rem;color:#ffd9c2;line-height:1.2}
+.stats span{font-size:.85rem;color:#bfe7e3}
+
+/* 通用 Section */
+section{padding:3.4rem 1.2rem}
+.wrap{max-width:var(--maxw);margin:0 auto}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.2rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);background:var(--bg-2);padding:.2rem .7rem;border-radius:999px;text-transform:uppercase}
+.alt{background:var(--bg-2)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover,.card:focus-within{transform:translateY(-5px);border-color:var(--brand-3);box-shadow:0 18px 38px rgba(18,64,66,.16)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .tagline{font-size:.78rem;font-weight:800;color:var(--brand-2);letter-spacing:.08em}
+.media-card{padding:0;overflow:hidden}
+.media-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.media-card:hover img{transform:scale(1.05)}
+.media-card .body{padding:1.1rem 1.2rem 1.3rem}
+
+/* 筛选 + 卡片列表 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center}
+.chip{background:var(--card);border:1px solid var(--line);color:var(--ink-2);padding:.42rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:.18s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-left:auto}
+.search-box input{flex:1 1 180px;min-width:0;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:.92rem}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(31,148,144,.18)}
+.result-note{font-size:.88rem;color:var(--ink-2);margin:0 0 1rem}
+.empty{padding:1.6rem;text-align:center;color:var(--ink-2);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 资讯条目 */
+.news-list{display:grid;gap:1rem}
+.news-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:start;transition:.2s}
+.news-item:hover{border-color:var(--brand-3);box-shadow:var(--shadow)}
+.news-date{background:var(--bg-2);border-radius:12px;padding:.55rem .7rem;text-align:center;min-width:64px}
+.news-date strong{display:block;font-size:1.15rem;color:var(--brand);line-height:1.1}
+.news-date span{font-size:.72rem;color:var(--ink-2)}
+.news-item h3{margin:0 0 .35rem;font-size:1.03rem}
+.news-item p{margin:0 0 .6rem;font-size:.92rem;color:var(--ink-2)}
+.meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-2);align-items:center}
+.tag{background:var(--bg-2);color:var(--brand);border-radius:999px;padding:.12rem .65rem;font-weight:700}
+.actions{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.6rem}
+.act-btn{background:transparent;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;font-size:.82rem;color:var(--ink-2);transition:.18s;font-weight:600}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.act-btn.liked{background:#ffe8dd;border-color:var(--warm);color:#a04a1e}
+.act-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* FAQ */
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;padding:.2rem 1.1rem;transition:border-color .2s}
+.faq details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand-2);font-weight:700;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 .95rem;color:var(--ink-2);font-size:.94rem}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid var(--brand-3)}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem}
+.timeline li::before{content:"";position:absolute;left:-1.55rem;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--bg-2)}
+.timeline h3{margin:0 0 .25rem;font-size:1rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+.timeline time{font-size:.8rem;color:var(--brand-2);font-weight:700}
+
+/* 品牌理念双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split-text p{color:var(--ink-2)}
+.pill-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.pill-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2)}
+.pill-list li::before{content:"✓";color:var(--brand-2);font-weight:800}
+
+/* 页脚 */
+.site-footer{background:#0f4346;color:#c3e6e3;padding:2.6rem 1.2rem 1.4rem}
+.footer-grid{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#c3e6e3}
+.site-footer a:hover{color:#fff}
+.copyright{max-width:var(--maxw);margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.15);font-size:.82rem;color:#9ccbc7;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+
+/* 悬浮按钮 */
+.floaters{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.6rem;z-index:90}
+.floater{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--brand);font-weight:800;font-size:.8rem;box-shadow:var(--shadow);display:grid;place-items:center;transition:.2s}
+.floater:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none;transition:.25s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#102a2c;color:#eafaf8;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(12,44,46,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:150}
+.modal.open{display:flex}
+.modal-panel{background:var(--card);border-radius:20px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid var(--line);max-height:86vh;overflow:auto}
+.modal-panel h3{margin:.1rem 0 .7rem;font-size:1.15rem}
+.modal-panel p{color:var(--ink-2);font-size:.94rem}
+.modal-close{margin-left:auto;display:block;background:var(--bg-2);border:none;border-radius:10px;width:34px;height:34px;font-size:1.1rem;color:var(--brand);font-weight:800}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding-top:3rem}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{width:100%;order:3;margin:0;display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .6rem}
+  .site-nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .news-item{grid-template-columns:1fr}
+  .news-date{display:flex;gap:.5rem;justify-content:center;align-items:baseline;text-align:left}
+  section{padding:2.4rem 1rem}
+  .stats{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>久久澡婷婷姐</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#services">洗浴服务</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#guide">到店指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与会员</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#d3f1ee">社区公共洗浴 · 邻里生活品牌</span>
+        <h1 id="heroTitle">久久澡婷婷姐，把一池热水做成邻里间的<em>日常问候</em></h1>
+        <p class="lead">从清晨五点半的第一桶热水，到夜里十一点半最后一声“慢走”，久久澡婷婷姐把公共澡堂重新做成了社区客厅：泡池、桑拿、搓背、儿童戏水、读报角与热茶，都收在同一片温润水汽里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看洗浴服务</a>
+          <a class="btn btn-ghost" href="#guide">到店须知与时段</a>
+        </div>
+        <ul class="stats">
+          <li><strong>18 年</strong><span>社区连续运营</span></li>
+          <li><strong>42℃</strong><span>主泡池恒温区间</span></li>
+          <li><strong>6 区</strong><span>干湿分离功能分区</span></li>
+          <li><strong>1.2 万</strong><span>邻里会员家庭</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=80" alt="久久澡婷婷姐社区澡堂宽敞明亮的泡池区，水汽氤氲，木质长凳沿池摆放" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌简介 -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌简介</span>
+        <h2 id="aboutTitle">一间澡堂的口碑，来自每天重复的小事</h2>
+        <p>久久澡婷婷姐不是景区里的温汤，也不是写字楼里的高端会所。它长在老街巷口，服务的是把这里当第二个家的街坊。我们不追求繁复的项目名称，只在意水是不是干净、毛巾是不是柔软、老人上台阶有没有人扶一下。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=900&q=80" alt="久久澡婷婷姐澡堂内景，蒸汽上升的木质浴区与整齐排列的淋浴位" loading="lazy" width="900" height="600">
+        </figure>
+        <div class="split-text">
+          <h3>把温度和秩序一起照顾好</h3>
+          <p>水系统每两小时循环一次并记录浊度，池边地砖每三十分钟刮水一次，毛巾按颜色分区并单独高温消毒。婷婷姐常说，洗浴这件小事，说复杂很复杂，说简单也简单：让客人进来时松一口气，出去时净一身尘。</p>
+          <ul class="pill-list">
+            <li>主泡池水温稳定在 40℃～43℃，冬季加水频次加密</li>
+            <li>干蒸与湿蒸分室设置，门口设有温显与计时提示</li>
+            <li>助浴与搓背师傅持证上岗，按次计费不推销套餐</li>
+            <li>长者时段地面铺防滑垫，配一名专职巡场</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:2rem">
+        <article class="card">
+          <span class="tagline">源水与水质</span>
+          <h3>每日两检，数据上墙</h3>
+          <p>早上开店前与下午三点各做一次水质检测，余氯、浊度、温度三项结果现场公示，居民可随时核对。久久澡婷婷姐相信，看得见的标准才是真的标准。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">空间与动线</span>
+          <h3>干湿分流，不绕远路</h3>
+          <p>换鞋区、更衣区、淋浴区、泡池区、蒸房区、休息区依次展开，单程动线不超过 30 米。带孩子的家长可从侧廊直达儿童戏水池，不必穿过高温区。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">邻里与情感</span>
+          <h3>读报角与热茶</h3>
+          <p>休息区常备报纸、热水与一次性纸杯，墙上贴着社区公告与居民留言。许多老人把这里当作上午的固定去处，泡完澡坐半小时，聊几句家常再回家做饭。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 洗浴服务 -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">洗浴服务</span>
+        <h2 id="servicesTitle">从三分钟淋浴到两小时慢泡，这里有合适的选择</h2>
+        <p>久久澡婷婷姐把服务分成六个相互独立又能自由组合的板块，您既可以只冲个热水澡赶时间，也可以完整地泡、蒸、搓、歇。以下内容按类别筛选，也可直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="服务类别筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="pool" aria-pressed="false">泡池</button>
+        <button class="chip" data-filter="steam" aria-pressed="false">蒸浴</button>
+        <button class="chip" data-filter="rub" aria-pressed="false">搓背助浴</button>
+        <button class="chip" data-filter="family" aria-pressed="false">亲子</button>
+        <div class="search-box">
+          <label for="serviceSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索服务</label>
+          <input id="serviceSearch" type="search" placeholder="搜索：泡池 / 儿童 / 干蒸 …" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 项服务</p>
+
+      <div class="grid grid-3" id="serviceGrid">
+        <article class="card media-card" data-cat="pool" data-name="恒温泡池 大池 泡汤">
+          <img src="https://images.unsplash.com/photo-1531835551805-16d864c8d311?auto=format&fit=crop&w=700&q=80" alt="久久澡婷婷姐恒温泡池，水面清澈，池边设有温度显示牌" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tagline">泡池</span>
+            <h3>恒温大泡池</h3>
+            <p>主池恒温 42℃，水深 85 厘米，池底防滑颗粒；另有 38℃ 温池供初来者和长者适应。每两小时整池循坏过滤一次。</p>
+          </div>
+        </article>
+        <article class="card media-card" data-cat="steam" data-name="干蒸 湿蒸 汗蒸 蒸房">
+          <img src="https://images.unsplash.com/photo-1554062614-6da3d3d6e4a7?auto=format&fit=crop&w=700&q=80" alt="久久澡婷婷姐干蒸房木质墙面与计时沙漏，热气在木凳上缓缓上升" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tagline">蒸浴</span>
+            <h3>干蒸与湿蒸</h3>
+            <p>干蒸房 75℃、湿蒸房 50℃ 各一间，门口设温显与沙漏计时。建议单次不超过 15 分钟，两次之间补水休息。</p>
+          </div>
+        </article>
+        <article class="card media-card" data-cat="rub" data-name="搓背 助浴 按摩">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=700&q=80" alt="久久澡婷婷姐助浴区，师傅正在为居民做背部搓洗前的准备" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tagline">搓背助浴</span>
+            <h3>传统搓背与助浴</h3>
+            <p>老师傅手法轻稳，按次收费、明码标价；行动不便的长者可预约全程助浴，由专职人员陪同进出更衣区。</p>
+          </div>
+        </article>
+        <article class="card media-card" data-cat="family" data-name="儿童 亲子 戏水 陪护">
+          <img src="https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=700&q=80" alt="久久澡婷婷姐儿童戏水区，浅水池与彩色防滑垫，家长在旁看护" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tagline">亲子</span>
+            <h3>儿童戏水池</h3>
+            <p>水深 30 厘米的独立浅池，水温 36℃，配小凳、防滑垫与救生圈；周末有亲子时段，需家长全程陪同。</p>
+          </div>
+        </article>
+        <article class="card media-card" data-cat="pool" data-name="淋浴 热水 快洗">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=80" alt="久久澡婷婷姐淋浴区整齐的莲蓬头与挂钩，隔间干净整洁" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tagline">泡池</span>
+            <h3>快洗淋浴区</h3>
+            <p>四十个独立淋浴位，热水即开即来，隔间配挂钩与置物架。赶时间的上班族可走专用通道，二十分钟完成全程。</p>
+          </div>
+        </article>
+        <article class="card media-card" data-cat="family" data-name="休息区 热茶 读报 沙发">
+          <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=700&q=80" alt="久久澡婷婷姐休息区的木质长椅、热茶壶与报纸架" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="tagline">亲子</span>
+            <h3>休息茶歇区</h3>
+            <p>恒温休息厅配软垫长椅、热水与一次性纸杯，提供报纸与社区公告；儿童可在此等待家长，由巡场人员照看。</p>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有找到匹配的服务，请换个关键词试试，例如“泡池”“儿童”“干蒸”。</div>
+    </div>
+  </section>
+
+  <!-- 社区资讯 -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">社区资讯</span>
+        <h2 id="newsTitle">久久澡婷婷姐的日常记录与邻里消息</h2>
+        <p>这里收录社区的洗浴资讯、时段调整、居民活动与生活札记。文章下方可点赞、收藏，也可以把链接复制给邻居，一起约个时间泡池。</p>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-id="n1">
+          <div class="news-date"><strong>03</strong><span>12 月</span></div>
+          <div>
+            <h3>冬至前后延长营业，长者时段提前开放</h3>
+            <p>进入十二月，气温持续走低，久久澡婷婷姐即日起将晚间闭店时间延长至 23:30，并在 5:30—8:00 增设长者专属时段，届时地面加铺防滑垫，配一名巡场人员。居民若需陪同，可提前一天电话预约助浴。</p>
+            <div class="meta"><span class="tag">营业通知</span><span>久久澡婷婷姐运营组</span></div>
+            <div class="actions">
+              <button class="act-btn" data-like data-count="36" aria-live="polite">👍 点赞 36</button>
+              <button class="act-btn" data-save>☆ 收藏</button>
+              <button class="act-btn" data-copy="n1">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-id="n2">
+          <div class="news-date"><strong>28</strong><span>11 月</span></div>
+          <div>
+            <h3>干蒸房更换新木凳，温度预约上线</h3>
+            <p>干蒸房完成一次为期两天的维护，换装防烫处理的杉木凳面，并新增门口温显。用户可在前台领取号码牌，按牌号入房，满人时在休息区候叫，避免门口久站。</p>
+            <div class="meta"><span class="tag">设施维护</span><span>久久澡婷婷姐设施组</span></div>
+            <div class="actions">
+              <button class="act-btn" data-like data-count="19" aria-live="polite">👍 点赞 19</button>
+              <button class="act-btn" data-save>☆ 收藏</button>
+              <button class="act-btn" data-copy="n2">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-id="n3">
+          <div class="news-date"><strong>12</strong><span>11 月</span></div>
+          <div>
+            <h3>儿童戏水池周末增设亲子时段</h3>
+            <p>每周六、周日 9:00—11:00，儿童戏水池开放亲子时段，水温调整至 36℃，并增配两个浮圈和小凳。家长需全程陪同，入池前请先用淋浴位冲淋。</p>
+            <div class="meta"><span class="tag">亲子活动</span><span>久久澡婷婷姐亲子组</span></div>
+            <div class="actions">
+              <button class="act-btn" data-like data-count="27" aria-live="polite">👍 点赞 27</button>
+              <button class="act-btn" data-save>☆ 收藏</button>
+              <button class="act-btn" data-copy="n3">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-id="n4">
+          <div class="news-date"><strong>05</strong><span>11 月</span></div>
+          <div>
+            <h3>水质公示牌升级，每日两次结果上墙</h3>
+            <p>全新公示牌固定在换鞋区右侧，余氯、浊度、池温三项数据由值班人员手写并签署时间。居民如对数据有疑问，可当场向前台索取当日记录单核对。</p>
+            <div class="meta"><span class="tag">品质透明</span><span>久久澡婷婷姐质检组</span></div>
+            <div class="actions">
+              <button class="act-btn" data-like data-count="44" aria-live="polite">👍 点赞 44</button>
+              <button class="act-btn" data-save>☆ 收藏</button>
+              <button class="act-btn" data-copy="n4">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-id="n5">
+          <div class="news-date"><strong>21</strong><span>10 月</span></div>
+          <div>
+            <h3>老街澡堂的记忆：婷婷姐的十七年</h3>
+            <p>从一只手提的搪瓷盆，到如今六区分离的浴场，婷婷姐在这里见过街坊婚嫁、孩子长高、老人迟暮。她说，最值得留下的不是设备，是那句“热水够不够热”，问得越随口，越像是家人。</p>
+            <div class="meta"><span class="tag">邻里故事</span><span>久久澡婷婷姐编辑部</span></div>
+            <div class="actions">
+              <button class="act-btn" data-like data-count="58" aria-live="polite">👍 点赞 58</button>
+              <button class="act-btn" data-save>☆ 收藏</button>
+              <button class="act-btn" data-copy="n5">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h3 style="margin:2.4rem 0 .6rem">年度活动脉络</h3>
+      <ol class="timeline">
+        <li>
+          <time>3 月 · 春分</time>
+          <h3>开池换水季</h3>
+          <p>主泡池与温池同步换水清洗，开放时间调整一天，居民可免费领取一次性拖鞋。</p>
+        </li>
+        <li>
+          <time>6 月 · 夏至</time>
+          <h3>纳凉夜泡</h3>
+          <p>晚间开放露天风回廊，池温下调至 39℃，配凉茶与蚊香，适合饭后散步来坐一坐。</p>
+        </li>
+        <li>
+          <time>9 月 · 秋分</time>
+          <h3>长者关怀周</h3>
+          <p>六十岁以上居民免搓背人工费，志愿者协助更衣，巡场频次加密。</p>
+        </li>
+        <li>
+          <time>12 月 · 冬至</time>
+          <h3>暖冬延时段</h3>
+          <p>夜场延长至 23:30，增设姜茶桶与烘鞋架，门口台阶加装扶手。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 到店指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">到店指南</span>
+        <h2 id="guideTitle">第一次来久久澡婷婷姐，可以按这六步走</h2>
+        <p>洗浴顺序、停留时长、随身物品，都在这页说明。看完再进店，能省下不少犹豫的时间，也能让身体更舒服。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>第一步：换鞋与取牌</h3>
+          <p>进门在换鞋区坐下换拖鞋，鞋柜钥匙牌随手腕佩戴。贵重物品建议寄存前台，柜体全部带独立锁。</p>
+        </div>
+        <div class="card">
+          <h3>第二步：淋浴冲淋</h3>
+          <p>入池前请先完成一次全身冲淋，这既是礼貌，也帮助身体适应水温，减少温差带来的不适。</p>
+        </div>
+        <div class="card">
+          <h3>第三步：温池过渡</h3>
+          <p>建议先在 38℃ 温池停留五到八分钟，感觉适应后再进入 42℃ 主泡池，单次不超过二十分钟。</p>
+        </div>
+        <div class="card">
+          <h3>第四步：蒸浴补水</h3>
+          <p>干蒸或湿蒸控制在十五分钟内，出房后先坐三分钟再起身，喝温水补充，避免立刻冲冷水。</p>
+        </div>
+        <div class="card">
+          <h3>第五步：搓背与休息</h3>
+          <p>搓背按时段取号，师傅会先询问力度偏好。结束后至休息区坐一会儿，等身体完全平复再更衣。</p>
+        </div>
+        <div class="card">
+          <h3>第六步：更衣离场</h3>
+          <p>更衣区备有除湿机与吹风机，冬季可在门口烘鞋架取回烘干鞋履，离场时记得归还钥匙牌。</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:1.2rem">
+        <h3>随身物件与注意事项</h3>
+        <div class="grid grid-2">
+          <ul class="pill-list" style="margin-top:.4rem">
+            <li>建议携带：毛巾、拖鞋、洗漱用品、换洗衣物</li>
+            <li>提供使用：一次性纸杯、吹风机、置物篮、烘鞋架</li>
+          </ul>
+          <ul class="pill-list" style="margin-top:.4rem">
+            <li>空腹与饱餐后半小时内不建议泡池</li>
+            <li>心脑血管疾病、孕期或伤口未愈者请提前告知前台</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:1.2rem">
+        <article class="card">
+          <span class="tagline">常规时段</span>
+          <h3>5:30—22:30</h3>
+          <p>周一至周日全天开放，其中 5:30—8:00 为长者时段，23:00 起停止入场。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">暖冬延时段</span>
+          <h3>22:30—23:30</h3>
+          <p>冬至前后开放夜场，池温保持 41℃ 左右，增设姜茶与热毛巾服务。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">亲子时段</span>
+          <h3>周末 9:00—11:00</h3>
+          <p>儿童戏水池开放亲子专场，配备陪护人员，需家长全程在旁。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于久久澡婷婷姐，居民问得最多的几个问题</h2>
+        <p>以下内容根据前台两年来的咨询记录整理，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>久久澡婷婷姐的池水多久换一次？</summary>
+          <p>主泡池与温池每两小时完成一次循环过滤，每日闭店后进行整池清洗补水；每季度做一次全池排空刷洗。余氯、浊度与池温数据每日两次上墙公示，居民可现场核对。</p>
+        </details>
+        <details>
+          <summary>第一次来需要自备什么？</summary>
+          <p>毛巾与拖鞋自备更舒适，前台也提供一次性拖鞋与毛巾租用；洗浴用品、纸杯、吹风机、置物篮与烘鞋架均由店内免费提供。贵重物品请在换鞋区寄存。</p>
+        </details>
+        <details>
+          <summary>长者或者行动不便者可以单独来吗？</summary>
+          <p>可以在长者时段（5:30—8:00）单独到店，届时地面铺设防滑垫并配一名巡场人员协助。若需全程陪同，建议提前一天预约助浴服务，由专职人员陪同进出更衣与泡池区。</p>
+        </details>
+        <details>
+          <summary>儿童可以进入泡池区吗？</summary>
+          <p>身高 1.2 米以下儿童建议使用独立儿童戏水池，水深 30 厘米、水温 36℃。周末 9:00—11:00 为亲子时段，需家长全程陪同；不建议学龄前儿童进入 42℃ 主泡池。</p>
+        </details>
+        <details>
+          <summary>搓背和助浴怎么收费？可以预约吗？</summary>
+          <p>搓背按次计费，价格张贴在搓背区门口，不捆绑销售其他项目。助浴为长者与行动不便者提供，需提前一天电话或前台预约，我们会在确认时段后再安排人手。</p>
+        </details>
+        <details>
+          <summary>会员卡有什么权益？</summary>
+          <p>会员可享受洗浴时段优先入场、搓背九折、生日当月一次免费助浴，以及家属陪同票优惠。卡内余额长期有效，可随时在前台查询消费记录。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系与会员 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系与会员</span>
+        <h2 id="contactTitle">把热水和热乎话，都留给这条街</h2>
+        <p>有意见、有预约、有想聊的故事，都可以在这里找到我们。久久澡婷婷姐也欢迎邻里投稿，写写你与这间澡堂的旧事。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>到店与联系</h3>
+          <ul class="pill-list">
+            <li>地址：老街坊社区 东巷口 12 号（菜市场北侧五十米）</li>
+            <li>前台电话：021-0000 8899</li>
+            <li>营业时间：每日 5:30—22:30，暖冬夜场至 23:30</li>
+            <li>预约助浴：请提前一日在前台或电话登记</li>
+          </ul>
+          <div class="actions" style="margin-top:1rem">
+            <button class="act-btn" id="copyAddr">复制到店地址</button>
+            <button class="act-btn" id="openSubmit">我要投稿</button>
+            <button class="act-btn" id="openAuthor">作者与编辑信息</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>会员与提醒</h3>
+          <p>会员可在前台办理，享受时段优先、搓背折扣与生日助浴。您也可以留下联系方式，我们会在换水维护、时段调整与活动开始前发送提醒。</p>
+          <div class="search-box" style="margin-top:1rem;margin-left:0">
+            <label for="subEmail" style="position:absolute;left:-9999px">联系方式</label>
+            <input id="subEmail" type="text" placeholder="手机号或邮箱">
+            <button class="btn btn-primary" id="subBtn" style="padding:.5rem 1.1rem">订阅提醒</button>
+          </div>
+          <p id="subMsg" style="font-size:.86rem;color:var(--brand-2);margin:.8rem 0 0" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h3>久久澡婷婷姐</h3>
+      <p style="font-size:.9rem;margin:0">社区公共洗浴品牌，十八年守着一条老街的热水。泡池、蒸浴、搓背、亲子戏水与休息茶歇，都在同一片水汽里。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#services">洗浴服务</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#guide">到店指南</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>服务信息</h3>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">会员与预约</a></li>
+        <li>长者时段：5:30—8:00</li>
+        <li>亲子时段：周末 9:00—11:00</li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <ul>
+        <li>东巷口 12 号</li>
+        <li>021-0000 8899</li>
+        <li>每日 5:30—22:30</li>
+        <li>预约助浴请提前一日</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 久久澡婷婷姐 · 社区公共洗浴品牌官网</span>
+    <span>整理更新：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<div class="floaters">
+  <button class="floater" id="toTop" aria-label="回到顶部">↑</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-panel">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">向久久澡婷婷姐投稿</h3>
+    <p>欢迎写下你与这间澡堂的故事，或是关于泡池、蒸浴、搓背的经验。稿件经编辑整理后，会出现在社区资讯板块。</p>
+    <label for="subTitle" style="font-size:.86rem;font-weight:700">标题</label>
+    <input id="subTitle" type="text" placeholder="例如：我在久久澡婷婷姐的第一个冬天" style="width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;margin:.3rem 0 .8rem">
+    <label for="subBody" style="font-size:.86rem;font-weight:700">内容</label>
+    <textarea id="subBody" rows="4" placeholder="写下你的稿件内容…" style="width:100%;padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;margin:.3rem 0 .9rem;font-family:inherit"></textarea>
+    <button class="btn btn-primary" id="submitSend">提交投稿</button>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-panel">
+    <button class="modal-close" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">作者与编辑信息</h3>
+    <p><strong>婷姐（婷婷姐）</strong>：久久澡婷婷姐创始人，负责水系统与时段安排，十八年每日巡场。她最爱问的一句话是“水温合适吗”。</p>
+    <p><strong>社区资讯编辑部</strong>：由三位本地居民与两名店内员工组成，负责整理活动通知、设施维护与邻里故事，所有稿件均经现场核实后发布。</p>
+    <p style="font-size:.86rem;color:var(--ink-2)">如对稿件内容有异议或需更正，请通过前台电话联系，我们会在三个工作日内回复。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 顶部进度条 */
+  var progress = document.getElementById('progress');
+  function updateProgress(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = pct + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  updateProgress();
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          navLinks.forEach(function(l){ l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id); });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* 服务筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var serviceCards = Array.prototype.slice.call(document.querySelectorAll('#serviceGrid > article'));
+  var searchInput = document.getElementById('serviceSearch');
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    serviceCards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var vis = catOk && qOk;
+      card.hidden = !vis;
+      card.style.display = vis ? '' : 'none';
+      if(vis) shown++;
+    });
+    resultNote.textContent = q === '' && currentFilter === 'all'
+      ? '共 6 项服务'
+      : ('筛选结果：' + shown + ' 项服务' + (q ? '（关键词“' + q + '”）' : ''));
+    emptyState.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var cur = likeBtn.dataset.cur ? parseInt(likeBtn.dataset.cur, 10) : base;
+      var next = liked ? cur + 1 : (cur > base ? cur - 1 : base);
+      likeBtn.dataset.cur = next;
+      likeBtn.textContent = '👍 点赞 ' + next;
+      showToast(liked ? '已点赞这篇资讯' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，可在手机相册或书签中查看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var id = copyBtn.dataset.copy;
+      var url = location.href.split('#')[0] + '#news';
+      var text = '久久澡婷婷姐社区资讯（' + id + '）：' + url;
+      copyText(text, '链接已复制，分享给邻居吧');
+      return;
+    }
+  });
+
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  document.getElementById('copyAddr').addEventListener('click', function(){
+    copyText('久久澡婷婷姐 · 老街坊社区东巷口 12 号（菜市场北侧五十米）', '到店地址已复制');
+  });
+
+  /* 订阅提醒 */
+  document.getElementById('subBtn').addEventListener('click', function(){
+    var v = (document.getElementById('subEmail').value || '').trim();
+    var msg = document.getElementById('subMsg');
+    if(v === ''){
+      msg.textContent = '请先填写手机号或邮箱。';
+      showToast('请先填写联系方式');
+      return;
+    }
+    var isPhone = /^1[3-9]\d{9}$/.test(v);
+    var isMail = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!isPhone && !isMail){
+      msg.textContent = '格式看起来不太对，请填写 11 位手机号或完整邮箱。';
+      showToast('格式有误，请检查后再试');
+      return;
+    }
+    msg.textContent = '已登记：' + v + '。换水维护与活动前会提前提醒你。';
+    showToast('订阅成功，感谢关注久久澡婷婷姐');
+    document.getElementById('subEmail').value = '';
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('open');
+    var btn = m.querySelector('.modal-close');
+    if(btn) btn.focus();
+  }
+  function closeModal(m){
+    m.classList.remove('open');
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openAuthor').addEventListener('click', function(){ openModal('authorModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.closest('.modal')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(m); });
+    m.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(m); });
+  });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var t = (document.getElementById('subTitle').value || '').trim();
+    var b = (document.getElementById('subBody').value || '').trim();
+    if(t === '' || b === ''){
+      showToast('标题和内容都需要填写');
+      return;
+    }
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subBody').value = '';
+    closeModal(document.getElementById('submitModal'));
+    showToast('投稿已收到，编辑会在三个工作日内联系你');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "久久澡婷婷姐",
+  "description": "久久澡婷婷姐是社区公共洗浴品牌，提供恒温泡池、干湿蒸、传统搓背助浴、儿童戏水与休息茶歇，并持续公示水质与温度数据。",
+  "url": "https://www.jiujiuzao-tingtingjie.example/",
+  "telephone": "021-0000-8899",
+  "priceRange": "¥¥",
+  "openingHours": "Mo-Su 05:30-22:30",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "老街坊社区东巷口12号",
+    "addressLocality": "上海市",
+    "addressCountry": "CN"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "1026"
+  },
+  "makesOffer": [
+    { "@type": "Offer", "name": "恒温大泡池" },
+    { "@type": "Offer", "name": "干蒸与湿蒸" },
+    { "@type": "Offer", "name": "传统搓背与助浴" },
+    { "@type": "Offer", "name": "儿童戏水池亲子时段" },
+    { "@type": "Offer", "name": "休息茶歇区" }
+  ]
+}
+</script>
+</body>
+</html>
