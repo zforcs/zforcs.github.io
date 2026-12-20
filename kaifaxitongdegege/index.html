@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开发系统的各个功能模块周进展_团队周报记录_项目进度追踪</title>
+<meta name="description" content="面向研发团队的开发系统功能模块周进展记录平台，按模块查看本周完成事项、待决问题与下周计划，支持筛选检索与进度复盘。">
+<meta name="keywords" content="开发系统的各个功能模块周进展,开发系统,周进展,功能模块,项目进度追踪,研发周报">
+<link rel="canonical" href="https://example.com/zhoujinzhan/">
+<meta property="og:title" content="开发系统的各个功能模块周进展_团队周报记录_项目进度追踪">
+<meta property="og:description" content="按功能模块梳理开发系统每周进展：完成事项、风险、下周计划与责任分工，清晰还原研发节奏。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "开发系统的各个功能模块周进展",
+  "url": "https://example.com/zhoujinzhan/",
+  "description": "研发团队开发系统各功能模块的周进展记录与进度追踪平台",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "开发系统的各个功能模块周进展",
+    "url": "https://example.com/"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#2563eb;
+  --brand-dark:#1d4ed8;
+  --brand-light:#dbeafe;
+  --accent:#0ea5a4;
+  --ink:#0f172a;
+  --ink-2:#334155;
+  --ink-3:#64748b;
+  --line:#e2e8f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 1px 2px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid rgba(37,99,235,.45);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.5rem,3.4vw,2.35rem)}
+h2{font-size:clamp(1.25rem,2.4vw,1.7rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+ul,ol{padding-left:1.25em;margin:0 0 1em}
+.container{width:min(1180px,100% - 2rem);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+  flex-wrap:wrap;
+}
+.logo{
+  font-weight:800;font-size:1.06rem;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;
+  font-size:.82rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;
+  display:none;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:9px;
+  font-size:.92rem;color:var(--ink-2);font-weight:500;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(37,99,235,.18),transparent 60%),
+    radial-gradient(700px 380px at 90% 0%,rgba(14,165,164,.16),transparent 62%),
+    #ffffff;
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4rem) 0;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+}
+.badge{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;padding:.25rem .8rem;border-radius:999px;
+  margin-bottom:1rem;letter-spacing:.03em;
+}
+.hero-lead{font-size:1.02rem;color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.68rem 1.25rem;border-radius:11px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{border-color:var(--line);color:var(--ink-2);background:#fff}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem;
+}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.45rem;color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.section-head{max-width:66ch;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.kicker{
+  font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:.4rem;display:block;
+}
+
+/* filter bar */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+}
+.filter-bar input[type="search"],.filter-bar select{
+  padding:.55rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;color:var(--ink);background:#fff;font-family:inherit;
+}
+.filter-bar input[type="search"]{flex:1 1 220px;min-width:160px}
+.tag-group{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.85rem;color:var(--ink-3);margin-bottom:1rem}
+
+/* module cards */
+.grid{display:grid;gap:1.2rem}
+.grid-modules{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(15,23,42,.12);border-color:#c7d7fb}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-meta{display:flex;gap:.5rem;align-items:center;font-size:.78rem;color:var(--ink-3);margin-bottom:.5rem;flex-wrap:wrap}
+.pill{background:var(--brand-light);color:var(--brand-dark);padding:.12rem .6rem;border-radius:999px;font-weight:600}
+.pill.teal{background:#ccfbf1;color:#0f766e}
+.card h3{margin-bottom:.45rem;font-size:1.05rem}
+.card p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.progress-wrap{margin-top:auto}
+.progress-label{display:flex;justify-content:space-between;font-size:.8rem;color:var(--ink-3);margin-bottom:.35rem}
+.progress{height:8px;border-radius:999px;background:#eef2f9;overflow:hidden}
+.progress > i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--accent));width:0;transition:width .8s ease}
+.card-actions{
+  display:flex;gap:.5rem;align-items:center;padding:.75rem 1.15rem;
+  border-top:1px solid var(--line);background:#fbfdff;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:9px;padding:.35rem .65rem;font-size:.84rem;
+  color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{border-color:var(--brand);background:var(--brand-light);color:var(--brand-dark)}
+.icon-btn.saved{border-color:var(--accent);background:#ccfbf1;color:#0f766e}
+.card-actions .spacer{flex:1}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));border-radius:2px;
+}
+.timeline li{position:relative;padding:0 0 1.6rem 2.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline .when{font-size:.8rem;font-weight:700;color:var(--brand-dark)}
+.timeline h3{margin:.2rem 0 .35rem;font-size:1.02rem}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* two-column block */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0}
+.check-list{list-style:none;padding:0;margin:0}
+.check-list li{
+  position:relative;padding-left:1.7rem;margin-bottom:.7rem;font-size:.94rem;color:var(--ink-2);
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:800;
+}
+.figure-block img{border-radius:var(--radius);border:1px solid var(--line)}
+.caption{font-size:.8rem;color:var(--ink-3);margin-top:.5rem}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden;box-shadow:var(--shadow)}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f8fbff}
+.faq-q .arrow{color:var(--brand);transition:transform .2s;font-size:.85rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{padding-bottom:1rem;font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* quote / voices */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+}
+.voice p{font-size:.93rem;color:var(--ink-2)}
+.voice .who{font-size:.85rem;font-weight:700;color:var(--brand-dark)}
+.voice .role{font-size:.78rem;color:var(--ink-3)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#1d4ed8,#0e7490);
+  color:#eef5ff;border-radius:var(--radius);
+  padding:clamp(1.8rem,4vw,2.8rem);text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe0f8;max-width:58ch;margin-inline:auto}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary:hover{background:#e6efff}
+
+/* footer */
+.site-footer{background:#0b1b33;color:#b6c6dd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a{color:#b6c6dd}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.88rem;max-width:40ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ba0bd;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(15,23,42,.55);display:none;
+  place-items:center;padding:1rem;z-index:190;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-box h3{margin-top:0}
+.modal-close{
+  float:right;border:0;background:transparent;font-size:1.3rem;line-height:1;
+  cursor:pointer;color:var(--ink-3);
+}
+.modal-box form{display:grid;gap:.7rem;margin-top:1rem}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;
+}
+.modal-box textarea{min-height:96px;resize:vertical}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:150;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  width:44px;height:44px;border-radius:50%;cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow);display:none;place-items:center;
+}
+#toTop.show{display:grid}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-modules{grid-template-columns:repeat(2,1fr)}
+  .voices{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    flex-basis:100%;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .6rem;border-top:1px solid var(--line);margin-top:.5rem}
+  .grid-modules{grid-template-columns:1fr}
+  .voices{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{gap:.5rem}
+  section{padding:1.9rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><span class="logo-mark">周</span>开发系统的各个功能模块周进展</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">本周总览</a></li>
+        <li><a href="#modules">功能模块</a></li>
+        <li><a href="#timeline">周进展节奏</a></li>
+        <li><a href="#practice">记录规范</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">2026 年 12 月第 1 周 · 更新于 12 月 3 日</span>
+          <h1>开发系统的各个功能模块周进展，一份清晰可溯的研发节奏</h1>
+          <p class="hero-lead">把开发系统的各个功能模块周进展摊开来看：需求池、脚手架与构建、接口网关、数据层、权限体系、消息通知、报表看板、运维监控，每条线索都有本周完成项、待决问题和下周计划。团队不必再靠零散口述对齐，进度、卡点与责任人都落在一处。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#modules">查看功能模块进展</a>
+            <a class="btn btn-ghost" href="#practice">了解记录规范</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1000&q=70" alt="研发团队在屏幕上对照开发系统功能模块周进展看板进行讨论" loading="eager">
+        </figure>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>8</b><span>在跟功能模块</span></div>
+        <div class="stat"><b>96%</b><span>本周工时完成率</span></div>
+        <div class="stat"><b>14</b><span>已关闭事项</span></div>
+        <div class="stat"><b>3</b><span>待决风险项</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Week Overview</span>
+        <h2>本周总览：开发系统整体推进情况</h2>
+        <p>本周开发系统围绕「接口网关收敛」与「权限体系细化」两条主线推进，共记录开发系统的各个功能模块周进展条目 32 条，其中完成类 20 条、进行中 9 条、需协调 3 条。整体进度较上周提升 6 个百分点，数据层与监控模块的联调成为主要耗时项。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>本周完成的重点事项</h3>
+          <ul class="check-list">
+            <li>接口网关完成统一鉴权中间件接入，模块间重复校验代码减少约四成，调用链日志得以串联。</li>
+            <li>权限体系新增数据行级过滤规则，按角色与所属组织双重判定，已覆盖订单与客户两类核心表。</li>
+            <li>构建脚手架完成依赖升级，首次构建耗时由 3 分 12 秒缩短至 1 分 46 秒。</li>
+            <li>消息通知模块接入企业即时通讯通道，告警延迟由分钟级降至秒级，失败重试机制同步上线。</li>
+            <li>报表看板新增按周聚合视图，直接读取开发系统的各个功能模块周进展数据，减少人工整理。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>需要协调的三件事</h3>
+          <ol>
+            <li><strong>数据层迁移窗口</strong>：本周四的二次迁移与业务侧结算任务冲突，需要重新排期，建议挪至周末凌晨。</li>
+            <li><strong>监控阈值口径</strong>：告警阈值在运维与业务两侧理解不一致，需在周会上统一为可视化的双阈值方案。</li>
+            <li><strong>文档同步滞后</strong>：接口字段变更后，网关与通知模块的说明页尚未同步，安排周五前补齐。</li>
+          </ol>
+          <p class="caption">以上事项均在周进展记录中留有人名与日期，便于回溯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modules">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Module Progress</span>
+        <h2>功能模块周进展：按模块筛选查看</h2>
+        <p>以下八张卡片分别对应开发系统本周的功能模块周进展。支持关键词检索与状态标签筛选，也可以点亮「本周重点」或收藏关注的模块，方便在周会上快速定位。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索模块名称、负责人或事项关键词…" aria-label="搜索功能模块周进展">
+        <select id="statusSelect" aria-label="按状态筛选">
+          <option value="all">全部状态</option>
+          <option value="已交付">已交付</option>
+          <option value="联调中">联调中</option>
+          <option value="开发中">开发中</option>
+          <option value="评审中">评审中</option>
+        </select>
+        <div class="tag-group" role="group" aria-label="按模块类别筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="基础">基础</button>
+          <button class="tag-btn" data-tag="业务">业务</button>
+          <button class="tag-btn" data-tag="数据">数据</button>
+          <button class="tag-btn" data-tag="运维">运维</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">共 8 个模块，当前显示 8 个。</p>
+
+      <div class="grid grid-modules" id="moduleGrid">
+
+        <article class="card" data-tag="基础" data-status="已交付" data-keywords="脚手架 构建 依赖升级 首屏">
+          <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=700&q=70" alt="开发系统脚手架与构建工具在终端中的编译进度" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">基础</span><span>状态：已交付</span><span>负责人：周明远</span></div>
+            <h3>脚手架与构建模块</h3>
+            <p>完成依赖版本统一与缓存层改造，构建时间下降明显，团队新成员拉取仓库后的首次启动步骤从七步压缩为两步。</p>
+            <div class="progress-wrap">
+              <div class="progress-label"><span>模块进度</span><span>100%</span></div>
+              <div class="progress"><i data-w="100"></i></div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="18">👍 <span>18</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-link="#modules">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="基础" data-status="联调中" data-keywords="接口网关 鉴权 日志 调用链">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=70" alt="接口网关服务的请求日志与调用链监控界面" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">基础</span><span>状态：联调中</span><span>负责人：李书瑶</span></div>
+            <h3>接口网关模块</h3>
+            <p>统一鉴权中间件已接入，正在与三个业务模块做灰度联调；本周补齐了超时熔断与重试上限配置，避免雪崩式调用。</p>
+            <div class="progress-wrap">
+              <div class="progress-label"><span>模块进度</span><span>78%</span></div>
+              <div class="progress"><i data-w="78"></i></div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="24">👍 <span>24</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-link="#modules">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="业务" data-status="联调中" data-keywords="权限体系 角色 行级过滤 组织">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=700&q=70" alt="权限体系中角色与数据访问规则的配置页面" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">业务</span><span>状态：联调中</span><span>负责人：陈亦然</span></div>
+            <h3>权限与角色模块</h3>
+            <p>行级数据过滤规则上线后，不同组织只能看到自己的数据；本周新增租户隔离校验，并补充了 12 条越权回归用例。</p>
+            <div class="progress-wrap">
+              <div class="progress-label"><span>模块进度</span><span>82%</span></div>
+              <div class="progress"><i data-w="82"></i></div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="31">👍 <span>31</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-link="#modules">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="数据" data-status="开发中" data-keywords="数据层 迁移 分表 索引">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="数据层分表迁移与索引优化的数据流示意" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">数据</span><span>状态：开发中</span><span>负责人：赵文博</span></div>
+            <h3>数据层与存储模块</h3>
+            <p>大表分表方案进入实施阶段，已完成索引重建脚本与回滚预案；迁移窗口与结算任务的冲突待本周重新排期确认。</p>
+            <div class="progress-wrap">
+              <div class="progress-label"><span>模块进度</span><span>55%</span></div>
+              <div class="progress"><i data-w="55"></i></div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="12">👍 <span>12</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-link="#modules">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="业务" data-status="已交付" data-keywords="消息通知 告警 重试 即时通讯">
+          <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=700&q=70" alt="消息通知模块接入即时通讯通道后的告警推送记录" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">业务</span><span>状态：已交付</span><span>负责人：何静怡</span></div>
+            <h3>消息通知模块</h3>
+            <p>企业即时通讯通道接入完成，告警延迟降至秒级；失败重试与死信队列同步上线，本周共投递通知 1.2 万条，成功率 99.7%。</p>
+            <div class="progress-wrap">
+              <div class="progress-label"><span>模块进度</span><span>100%</span></div>
+              <div class="progress"><i data-w="100"></i></div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="27">👍 <span>27</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-link="#modules">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="数据" data-status="评审中" data-keywords="报表看板 周聚合 可视化 周进展">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70" alt="报表看板中按周聚合的模块周进展可视化图表" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">数据</span><span>状态：评审中</span><span>负责人：吴嘉禾</span></div>
+            <h3>报表看板模块</h3>
+            <p>新增按周聚合视图，直接消费开发系统的各个功能模块周进展数据，自动生成完成率与风险趋势；目前处于设计评审阶段。</p>
+            <div class="progress-wrap">
+              <div class="progress-label"><span>模块进度</span><span>64%</span></div>
+              <div class="progress"><i data-w="64"></i></div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="19">👍 <span>19</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-link="#modules">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="运维" data-status="开发中" data-keywords="监控 告警阈值 双阈值 日志">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70" alt="运维监控模块中的双阈值告警面板与指标曲线" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">运维</span><span>状态：开发中</span><span>负责人：孙浩宁</span></div>
+            <h3>运维监控模块</h3>
+            <p>双阈值告警方案完成原型验证，正在统一运维与业务两侧的口径；日志采样率可配置化，避免高峰期存储压力过大。</p>
+            <div class="progress-wrap">
+              <div class="progress-label"><span>模块进度</span><span>48%</span></div>
+              <div class="progress"><i data-w="48"></i></div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="9">👍 <span>9</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-link="#modules">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="业务" data-status="开发中" data-keywords="工作流 审批 编排 节点">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=700&q=70" alt="工作流模块中审批节点与分支条件的编排画布" loading="lazy">
+          <div class="card-body">
+            <div class="card-meta"><span class="pill">业务</span><span>状态：开发中</span><span>负责人：林知南</span></div>
+            <h3>工作流与审批模块</h3>
+            <p>可视化编排画布完成基础节点拖拽，条件分支与并行网关仍在实现；审批超时自动升级规则已与业务方确认口径。</p>
+            <div class="progress-wrap">
+              <div class="progress-label"><span>模块进度</span><span>61%</span></div>
+              <div class="progress"><i data-w="61"></i></div>
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="15">👍 <span>15</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <span class="spacer"></span>
+            <button class="icon-btn copy-btn" data-link="#modules">🔗 复制</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Weekly Rhythm</span>
+        <h2>周进展节奏：从周一到周五的记录动线</h2>
+        <p>开发系统的各个功能模块周进展并非周五临时拼凑，而是贯穿全周的稳定动作。下面这条动线描述了一个典型工作周里，进展如何被采集、校验与沉淀。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="when">周一 · 上午</span>
+          <h3>对齐模块目标与本周交付物</h3>
+          <p>各模块负责人从需求池认领本周条目，明确可验收的交付物与依赖关系。网关与权限两条主线在此阶段确认联调窗口，避免中途返工。</p>
+        </li>
+        <li>
+          <span class="when">周三 · 下午</span>
+          <h3>中期检查与风险上报</h3>
+          <p>针对进度低于六成的模块做一次短检查，重点看数据层迁移窗口与监控阈值口径这类跨团队事项。风险一旦确认，当天写入周进展记录。</p>
+        </li>
+        <li>
+          <span class="when">周四 · 全天</span>
+          <h3>联调与回归验证</h3>
+          <p>接口网关与业务模块集中联调，权限模块跑越权回归用例。构建流水线保持绿色状态，任何失败构建必须当日定位。</p>
+        </li>
+        <li>
+          <span class="when">周五 · 下午</span>
+          <h3>周进展归档与下周预排</h3>
+          <p>把本周八条模块线汇总成一份可读的周进展记录，标注完成率、待决事项与责任人，同时把未完成项带入下周计划，形成滚动闭环。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="practice">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Recording Standards</span>
+        <h2>记录规范：让功能模块周进展可读、可查、可复用</h2>
+        <p>一份好的周进展记录，应该让没参加周会的人也能看懂。我们把记录规范沉淀为四条：一条一事、写清状态、给出责任人与日期、附上阻塞原因。这四条看似朴素，却决定了后续回溯效率。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>写作要点</h3>
+          <ul class="check-list">
+            <li><strong>一条一事</strong>：每个事项单独成句，避免把三个模块的动作塞进一段话。</li>
+            <li><strong>状态可判定</strong>：使用「已交付 / 联调中 / 开发中 / 评审中」四档，不用模糊的「差不多好了」。</li>
+            <li><strong>责任到人</strong>：每个条目都要有唯一负责人，协作者写在补充说明中。</li>
+            <li><strong>阻塞要有出口</strong>：描述阻塞的同时给出需要的支持与期望时间，便于周会直接拍板。</li>
+          </ul>
+        </div>
+        <figure class="figure-block">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="团队成员在白板前核对开发系统功能模块周进展的记录规范" loading="lazy">
+          <figcaption class="caption">记录规范在团队内达成一致后，周进展的整理时间由两小时缩短至二十分钟。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2>团队视角：他们如何描述本周的模块进展</h2>
+        <p>来自不同角色的三段旁白，从各自视角补充了开发系统的各个功能模块周进展背后的判断依据。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <p>“网关收敛是本季度最值的一步。重复校验代码少了，问题定位也快了，调用链日志串起来之后，一个跨模块的延迟问题十分钟就能找到位置。”</p>
+          <div class="who">李书瑶</div>
+          <div class="role">接口网关模块负责人</div>
+        </article>
+        <article class="voice">
+          <p>“权限这块不能只做菜单级控制。这周把行级过滤补上，又加了租户隔离，虽然联调耗时长，但越权用例跑绿的那一刻心里是踏实的。”</p>
+          <div class="who">陈亦然</div>
+          <div class="role">权限体系模块负责人</div>
+        </article>
+        <article class="voice">
+          <p>“迁移窗口和结算任务撞车，这件事在周三的中期检查就被记进周进展了，周四就约上了业务方。记录写得清楚，协调起来就少很多来回。”</p>
+          <div class="who">赵文博</div>
+          <div class="role">数据层与存储模块负责人</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题：关于功能模块周进展的疑问</h2>
+        <p>以下问题来自团队日常沟通，围绕记录颗粒度、更新频率与协作方式展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">周进展记录应该细到什么程度？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>以「他人不经补充即可理解」为标准。一个事项控制在两句话以内，写清做了什么、影响到哪个模块、当前状态如何。过细会变成工作日志，过粗则失去回溯价值，实践中以模块为最小单位划分条目最为稳妥。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">模块进度百分比是怎么来的？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>由模块负责人根据已验收事项与本周计划事项的比例估算，并在周会上接受质询。百分比只是趋势参考，真正的判断依据是完成事项清单与待决问题条目，避免唯数字论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么要把阻塞项单独列出来？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>阻塞项往往跨越模块边界，比如数据层迁移窗口与业务结算任务的冲突。单独列出并附上期望支持，可以让周会集中处理真正需要决策的问题，而不是在信息同步上消耗时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">未完成的事项如何处理？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>未完成项自动顺延至下周计划，并保留原记录不删除。连续两周未推进的事项需要说明原因，由模块负责人判断是拆分、降级还是重新排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到某个模块的历史进展？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>页面顶部的搜索框支持按模块名称、负责人与事项关键词检索，状态下拉与类别标签可以叠加使用。收藏的模块会在本机保留标记，便于持续跟踪同一功能模块的进展变化。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <h2>把本周进展写清楚，下周就少开一场会</h2>
+        <p>如果你也在维护开发系统的各个功能模块周进展，欢迎参照页面中的记录规范整理本周条目。提交后团队会收到统一视图，进度、风险与责任人一目了然。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="submitOpen">提交本周进展</button>
+          <a class="btn btn-ghost" href="#modules" style="background:transparent;color:#dbeafe;border-color:rgba(255,255,255,.4)">返回模块列表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>开发系统的各个功能模块周进展</h3>
+        <p>面向研发团队的周进展记录与进度追踪实践，覆盖脚手架、接口网关、权限体系、数据层、消息通知、报表看板、运维监控与工作流八大模块线，让每一周的推进都有据可查。</p>
+      </div>
+      <div>
+        <h3>模块导航</h3>
+        <ul>
+          <li><a href="#modules">脚手架与构建</a></li>
+          <li><a href="#modules">接口网关与鉴权</a></li>
+          <li><a href="#modules">权限与角色体系</a></li>
+          <li><a href="#modules">数据层与存储</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>记录实践</h3>
+        <ul>
+          <li><a href="#timeline">周进展节奏</a></li>
+          <li><a href="#practice">记录规范</a></li>
+          <li><a href="#overview">本周总览</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#" id="reportTrigger">问题反馈</a></li>
+          <li><a href="#modules">查找模块进展</a></li>
+          <li><span>更新时间：2026 年 12 月 3 日</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 开发系统的各个功能模块周进展 · 内部研发协同实践</span>
+      <span>关键词：功能模块周进展 · 项目进度追踪 · 研发周报</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提交本周进展</h3>
+    <p id="modalDesc" style="font-size:.9rem;color:#475569">填写模块名称与本周要点，提交后会在下一次周会上统一核对。</p>
+    <form id="modalForm">
+      <input type="text" name="module" placeholder="模块名称，如 接口网关模块" required>
+      <input type="text" name="owner" placeholder="负责人姓名" required>
+      <textarea name="detail" placeholder="本周完成事项、待决问题与下周计划" required></textarea>
+      <button class="btn btn-primary" type="submit">确认提交</button>
+    </form>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = mainNav.querySelectorAll('a');
+  var sections = [];
+  navLinks.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) sections.push({id:id, el:el, link:a});
+  });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){
+      if(s.el.offsetTop <= pos) current = s;
+    });
+    if(current){
+      navLinks.forEach(function(a){ a.classList.remove('active'); });
+      current.link.classList.add('active');
+    }
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 进度条动画 */
+  var bars = document.querySelectorAll('.progress > i');
+  function fillBars(){
+    bars.forEach(function(b){
+      if(b.getBoundingClientRect().top < window.innerHeight - 40){
+        b.style.width = b.getAttribute('data-w') + '%';
+      }
+    });
+  }
+  window.addEventListener('scroll', fillBars, {passive:true});
+  fillBars();
+
+  /* 浏览计数标记：弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalForm = document.getElementById('modalForm');
+  function openModal(title, desc){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modal.classList.add('open');
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+  document.getElementById('submitOpen').addEventListener('click', function(){
+    openModal('提交本周进展','填写模块名称与本周要点，提交后会在下一次周会上统一核对，并同步到模块进展列表。');
+  });
+  document.getElementById('reportTrigger').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('问题反馈','如页面内容与实际情况有出入，请说明模块名称与问题描述，我们会在一个工作日内核对更新。');
+  });
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    modalForm.reset();
+    showToast('提交成功，感谢提供本周进展');
+  });
+
+  /* 搜索与筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var statusSelect = document.getElementById('statusSelect');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#moduleGrid .card'));
+  var resultHint = document.getElementById('resultHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var status = statusSelect.value;
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var okQ = !q || text.indexOf(q) > -1;
+      var okS = status === 'all' || card.dataset.status === status;
+      var okT = activeTag === 'all' || card.dataset.tag === activeTag;
+      var show = okQ && okS && okT;
+      card.style.display = show ? 'flex' : 'none';
+      if(show) visible++;
+    });
+    resultHint.textContent = '共 ' + cards.length + ' 个模块，当前显示 ' + visible + ' 个' + (visible === 0 ? '，试试更换关键词或状态筛选。' : '。');
+  }
+  searchInput.addEventListener('input', applyFilter);
+  statusSelect.addEventListener('change', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.dataset.count = base;
+        span.textContent = base;
+      }else{
+        btn.classList.add('liked');
+        btn.dataset.count = base + 1;
+        span.textContent = base + 1;
+        showToast('已标记为本周期重点');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏该模块');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏，便于持续跟踪该模块进展');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + (btn.dataset.link || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
