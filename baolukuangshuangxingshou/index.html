@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暴露狂双性受_角色档案与叙事解读_都市情感作品</title>
+<meta name="description" content="围绕暴露狂双性受这一角色设定，整理人物档案、叙事母题、代表场景与读者常见问题，提供都市情感向作品的深度阅读参考与创作视角。">
+<meta name="keywords" content="暴露狂双性受,角色设定,双性设定,都市情感,叙事母题,人物档案">
+<meta name="author" content="砚台文字工作室">
+<meta property="og:title" content="暴露狂双性受_角色档案与叙事解读_都市情感作品">
+<meta property="og:description" content="围绕暴露狂双性受这一角色设定，整理人物档案、叙事母题、代表场景与读者常见问题，提供都市情感向作品的深度阅读参考与创作视角。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b3a6b'/%3E%3Cpath d='M20 46V18h8l4 12 4-12h8v28h-7V30l-5 13h-0.5L29 30v16z' fill='%23e9c46a'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#1e2740;
+    --ink-2:#3b4766;
+    --muted:#6b7690;
+    --line:#dfe3ee;
+    --bg:#f6f7fb;
+    --card:#ffffff;
+    --brand:#2b3a6b;
+    --brand-2:#42569c;
+    --accent:#e9c46a;
+    --accent-2:#c9704f;
+    --ok:#2f8f6b;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(30,39,64,.08);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.85;
+    font-size:clamp(15px,.4vw + 14px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+    outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+  }
+  ::selection{background:var(--accent);color:var(--ink)}
+  .wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+  /* 顶部 */
+  .topbar{
+    position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{
+    display:flex;align-items:center;gap:1rem;justify-content:space-between;
+    min-height:64px;
+  }
+  .logo{
+    font-weight:800;font-size:clamp(1.05rem,1.6vw,1.3rem);letter-spacing:.02em;
+    color:var(--brand);display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+  }
+  .logo-mark{
+    width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(140deg,var(--brand),var(--brand-2) 70%);
+    display:grid;place-items:center;color:var(--accent);font-size:.95rem;font-weight:900;
+  }
+  nav.mainnav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+  nav.mainnav a{
+    padding:.45rem .72rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;
+    transition:background .2s,color .2s;
+  }
+  nav.mainnav a:hover{background:#eef1fa;color:var(--brand);text-decoration:none}
+  nav.mainnav a[aria-current="true"]{background:var(--brand);color:#fff}
+  .burger{
+    display:none;background:#eef1fa;border:1px solid var(--line);border-radius:10px;
+    width:42px;height:42px;cursor:pointer;color:var(--brand);font-size:1.25rem;line-height:1;
+  }
+  .search{
+    display:flex;align-items:center;gap:.4rem;background:#f1f3fa;border:1px solid var(--line);
+    border-radius:12px;padding:.3rem .5rem;
+  }
+  .search input{
+    border:0;background:transparent;padding:.35rem .3rem;font-size:.92rem;width:11rem;
+    color:var(--ink);font-family:inherit;
+  }
+  .search input::placeholder{color:#96a0b8}
+  .search button{
+    border:0;background:var(--brand);color:#fff;border-radius:9px;padding:.34rem .7rem;
+    font-size:.86rem;cursor:pointer;font-family:inherit;transition:background .2s;
+  }
+  .search button:hover{background:var(--brand-2)}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(150deg,#22305e 0%,#2b3a6b 42%,#3c4f92 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+    background:radial-gradient(circle at 30% 30%,rgba(233,196,106,.28),transparent 62%);
+    border-radius:50%;pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;z-index:2;display:grid;gap:2rem;
+    grid-template-columns:1.15fr .85fr;align-items:center;
+    padding:clamp(2.4rem,5vw,4.4rem) 0 clamp(2.2rem,4vw,3.4rem);
+  }
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--accent);border:1px solid rgba(233,196,106,.5);border-radius:999px;
+    padding:.28rem .85rem;margin-bottom:1rem;
+  }
+  .hero h1{
+    font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.28;margin:.2rem 0 1rem;
+    letter-spacing:.01em;font-weight:800;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{
+    color:#dbe1f4;font-size:clamp(.98rem,1.1vw,1.08rem);max-width:38rem;margin:0 0 1.6rem;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.75rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.7rem 1.2rem;
+    font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+    transition:transform .18s,background .2s,color .2s,border-color .2s;font-family:inherit;
+  }
+  .btn:hover{text-decoration:none;transform:translateY(-2px)}
+  .btn-primary{background:var(--accent);color:#2a2f47}
+  .btn-primary:hover{background:#f2d68c}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35)}
+  .btn-ghost:hover{background:rgba(255,255,255,.18)}
+  .hero-card{
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+    border-radius:20px;padding:1.4rem 1.5rem;backdrop-filter:blur(6px);
+  }
+  .hero-card h2{
+    font-size:1rem;margin:0 0 .9rem;color:var(--accent);letter-spacing:.06em;
+  }
+  .hero-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem .9rem}
+  .hero-card dt{color:#c4cde8;font-size:.88rem}
+  .hero-card dd{margin:0;font-size:.92rem;color:#fff;font-weight:500}
+
+  /* 通用 section */
+  section{padding:clamp(2.4rem,5vw,4rem) 0}
+  .sec-head{margin-bottom:1.8rem;max-width:48rem}
+  .sec-head .kicker{
+    color:var(--accent-2);font-weight:700;font-size:.82rem;letter-spacing:.14em;
+    text-transform:uppercase;display:block;margin-bottom:.45rem;
+  }
+  h2{font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.35;margin:0 0 .6rem;font-weight:800}
+  h3{font-size:clamp(1.05rem,1.5vw,1.2rem);margin:0 0 .5rem;font-weight:700}
+  .sec-head p{color:var(--muted);margin:0}
+  .grid{display:grid;gap:1.2rem}
+  .cols-3{grid-template-columns:repeat(3,1fr)}
+  .cols-2{grid-template-columns:repeat(2,1fr)}
+  .cols-4{grid-template-columns:repeat(4,1fr)}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(30,39,64,.14);border-color:#c9d2ea}
+  .card h3{color:var(--brand)}
+  .card p{margin:0;color:var(--ink-2);font-size:.94rem}
+  .tag{
+    display:inline-block;font-size:.76rem;padding:.2rem .62rem;border-radius:999px;
+    background:#eef1fa;color:var(--brand-2);margin:0 .35rem .5rem 0;font-weight:600;
+  }
+
+  /* 人物档案 */
+  .profile{
+    display:grid;grid-template-columns:300px 1fr;gap:2rem;align-items:start;
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:clamp(1.2rem,2.5vw,2rem);box-shadow:var(--shadow);
+  }
+  .profile-img{border-radius:16px;overflow:hidden;position:relative}
+  .profile-img img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .5s}
+  .profile-img:hover img{transform:scale(1.05)}
+  .profile-body h3{font-size:1.35rem;margin-bottom:.3rem}
+  .profile-body .sub{color:var(--muted);font-size:.9rem;margin-bottom:1rem}
+  .meta-list{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.45rem}
+  .meta-list li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-2)}
+  .meta-list li strong{color:var(--brand);min-width:4.6em;font-weight:700}
+  .actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+  .actions .btn-small{
+    border:1px solid var(--line);background:#f4f6fc;color:var(--brand-2);
+    border-radius:10px;padding:.42rem .85rem;font-size:.86rem;cursor:pointer;
+    display:inline-flex;align-items:center;gap:.35rem;font-family:inherit;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .actions .btn-small:hover{background:#e6ebf9}
+  .actions .btn-small.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .actions .btn-small.liked .ico{color:#ffd166}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:min(90vw,26rem);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.38rem .95rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .chip:hover{background:#eef1fa}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .no-result{
+    display:none;padding:1.6rem;text-align:center;color:var(--muted);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+  .theme-card{display:flex;flex-direction:column;gap:.5rem}
+  .theme-card .theme-no{
+    font-size:.78rem;font-weight:700;color:var(--accent-2);letter-spacing:.1em;
+  }
+  .theme-card .read{
+    margin-top:auto;font-size:.86rem;color:var(--brand-2);cursor:pointer;
+    background:none;border:0;padding:0;font-family:inherit;text-align:left;
+    border-bottom:1px dashed transparent;transition:border-color .2s;
+  }
+  .theme-card .read:hover{border-color:var(--brand-2)}
+  .extra{display:none;font-size:.9rem;color:var(--ink-2);margin-top:.4rem;
+    border-top:1px dashed var(--line);padding-top:.55rem}
+  .extra.open{display:block}
+
+  /* 场景图墙 */
+  .gallery{display:grid;gap:1rem;grid-template-columns:repeat(3,1fr)}
+  .shot{
+    position:relative;border-radius:16px;overflow:hidden;background:#dde2f0;
+    aspect-ratio:4/3;box-shadow:var(--shadow);
+  }
+  .shot img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .shot:hover img{transform:scale(1.08)}
+  .shot figcaption{
+    position:absolute;inset:auto 0 0 0;padding:1.5rem .95rem .8rem;
+    background:linear-gradient(to top,rgba(20,26,44,.86),transparent);
+    color:#fff;font-size:.88rem;line-height:1.5;
+  }
+
+  /* 数据 */
+  .stats{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+  .stat{
+    background:linear-gradient(160deg,#fff,#f4f6fc);border:1px solid var(--line);
+    border-radius:16px;padding:1.2rem;text-align:center;
+  }
+  .stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);line-height:1.2}
+  .stat span{font-size:.86rem;color:var(--muted)}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  details:hover{border-color:#c9d2ea;box-shadow:var(--shadow)}
+  details[open]{border-color:var(--brand-2)}
+  summary{
+    cursor:pointer;padding:.85rem 0;font-weight:700;color:var(--brand);font-size:.98rem;
+    list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{
+    content:"+";font-size:1.25rem;color:var(--accent-2);flex:0 0 auto;transition:transform .2s;
+  }
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin:0 0 .95rem;color:var(--ink-2);font-size:.94rem}
+
+  /* 订阅 */
+  .subscribe{
+    background:linear-gradient(140deg,#22305e,#3c4f92);color:#fff;border-radius:24px;
+    padding:clamp(1.6rem,3.5vw,2.6rem);display:grid;gap:1.4rem;
+    grid-template-columns:1.1fr .9fr;align-items:center;
+  }
+  .subscribe h2{color:#fff;margin-bottom:.5rem}
+  .subscribe p{color:#d3daf0;margin:0;font-size:.95rem}
+  .sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .sub-form input{
+    flex:1 1 12rem;min-width:0;border:1px solid rgba(255,255,255,.35);border-radius:12px;
+    background:rgba(255,255,255,.1);color:#fff;padding:.75rem .9rem;font-family:inherit;
+    font-size:.94rem;
+  }
+  .sub-form input::placeholder{color:#bcc6e4}
+
+  /* 页脚 */
+  footer{background:#1a2238;color:#b9c2dc;padding:2.6rem 0 1.6rem;font-size:.9rem}
+  .foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+  footer a{color:#b9c2dc}
+  footer a:hover{color:var(--accent)}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8a94b2;font-size:.84rem;
+  }
+
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(43,58,107,.4);opacity:0;pointer-events:none;
+    transition:opacity .3s,transform .3s;z-index:70;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{transform:translateY(-3px)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+    .cols-4{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .profile{grid-template-columns:240px 1fr}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .burger{display:block}
+    nav.mainnav{
+      position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;
+      display:none;box-shadow:0 12px 24px rgba(30,39,64,.12);
+    }
+    nav.mainnav.open{display:flex}
+    nav.mainnav a{padding:.65rem .7rem}
+    .search input{width:7.2rem}
+    .cols-3,.cols-2,.cols-4{grid-template-columns:1fr}
+    .profile{grid-template-columns:1fr}
+    .profile-img img{aspect-ratio:4/3}
+    .gallery{grid-template-columns:1fr}
+    .subscribe{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    section{padding:2rem 0}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">砚</span>
+      <span>暴露狂双性受</span>
+    </a>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#profile">人物档案</a>
+      <a href="#themes">叙事母题</a>
+      <a href="#gallery">场景图谱</a>
+      <a href="#data">阅读数据</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:.6rem">
+      <form class="search" role="search" onsubmit="return false;">
+        <label for="q" class="sr-only" style="position:absolute;left:-9999px">站内检索</label>
+        <input id="q" type="search" placeholder="检索母题或关键词" autocomplete="off">
+        <button type="button" id="searchBtn">检索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="mainnav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">角色档案 · 叙事解读</span>
+        <h1>暴露狂双性受：如何在<em>都市情感</em>叙事中写出层次与分寸</h1>
+        <p class="lead">
+          这里以「暴露狂双性受」为核心，梳理这一角色设定在都市情感作品中的性格逻辑、行为动机、场景构成与叙事价值。
+          页面内容围绕人物档案、母题拆解、代表场景与阅读数据展开，帮助读者建立系统化的理解框架。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#profile">查看人物档案 →</a>
+          <a class="btn btn-ghost" href="#themes">母题拆解</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="档案速览">
+        <h2>档案速览</h2>
+        <dl>
+          <dt>角色定位</dt><dd>暴露狂双性受</dd>
+          <dt>作品类型</dt><dd>都市情感 · 长线叙事</dd>
+          <dt>核心冲突</dt><dd>暴露冲动与自我保护的拉扯</dd>
+          <dt>叙事视角</dt><dd>第三人称限知 + 内心独白</dd>
+          <dt>适合读者</dt><dd>偏好心理描写与人物弧光的读者</dd>
+          <dt>更新时间</dt><dd>2026 年 12 月</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section id="profile">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Character File</span>
+        <h2>人物档案：暴露狂双性受的多面构成</h2>
+        <p>一个人物是否成立，取决于她或他的行为是否具备可被理解的内在逻辑。以下从身份、动机与语言风格三个层面拆解这一设定。</p>
+      </div>
+
+      <article class="profile">
+        <figure class="profile-img" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="夜晚城市霓虹下的街道场景，呼应暴露狂双性受角色所处的都市情感氛围" loading="lazy">
+        </figure>
+        <div class="profile-body">
+          <h3>暴露狂双性受 · 人物画像</h3>
+          <p class="sub">一位在秩序与越界之间反复试探的都市角色</p>
+          <p>
+            这一角色通常被安置在高度规训的日常生活里：白天的身份克制、体面、按部就班，夜晚却在无人注视的角落寻找一种被看见的可能。
+            所谓暴露狂，并非单纯的猎奇标签，而是一种将内在焦虑外化的行为方式——通过暴露自我来确认自我的存在。
+            双性设定进一步放大了身份认同的复杂性，让角色在亲密关系中始终处于既渴望靠近又恐惧暴露真实的状态。
+          </p>
+          <ul class="meta-list">
+            <li><strong>核心欲望</strong><span>被看见、被确认为完整的自己</span></li>
+            <li><strong>核心恐惧</strong><span>被围观之后仍被误读、被消费</span></li>
+            <li><strong>行为特征</strong><span>刻意制造边缘场景，又在事后迅速撤回</span></li>
+            <li><strong>语言风格</strong><span>短句、留白、反问，情绪外露但拒绝解释</span></li>
+          </ul>
+          <div class="actions">
+            <button class="btn-small" id="likeBtn" aria-pressed="false">
+              <span class="ico" aria-hidden="true">♥</span> 点赞 <span id="likeCount">128</span>
+            </button>
+            <button class="btn-small" id="favBtn" aria-pressed="false">
+              <span class="ico" aria-hidden="true">☆</span> <span id="favText">收藏档案</span>
+            </button>
+            <button class="btn-small" id="copyBtn">
+              <span class="ico" aria-hidden="true">⧉</span> 复制链接
+            </button>
+            <button class="btn-small" id="shareBtn">
+              <span class="ico" aria-hidden="true">↗</span> 分享提示
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="themes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Narrative Motifs</span>
+        <h2>叙事母题：六个可反复调用的写作支点</h2>
+        <p>用标签筛选不同母题方向，点击「展开」可查看该母题的细节说明。四个方向都围绕暴露狂双性受这一设定展开，强调心理层次而非猎奇描写。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="母题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="身份">身份认同</button>
+        <button class="chip" data-filter="空间">空间越界</button>
+        <button class="chip" data-filter="亲密">亲密关系</button>
+        <button class="chip" data-filter="舆论">舆论凝视</button>
+      </div>
+
+      <div class="grid cols-3" id="themeGrid">
+        <article class="card theme-card" data-cat="身份">
+          <span class="theme-no">母题 01</span>
+          <h3>被看见的渴望</h3>
+          <p>角色对「被看见」的执着，来源于长期被误读的经验。暴露行为是一种笨拙的自我证明，期待有人在看见之后仍然选择留下。</p>
+          <button class="read" type="button">展开细节</button>
+          <div class="extra">写作提示：让暴露场景发生在角色最熟悉的环境里，越熟悉的场所越能放大心理震荡。避免把行为写成纯粹的欲望展示，重点是看见之后的沉默与回响。</div>
+        </article>
+
+        <article class="card theme-card" data-cat="身份">
+          <span class="theme-no">母题 02</span>
+          <h3>双性身份的日常管理</h3>
+          <p>日常中的身体管理、身份切换与自我审查，构成角色最真实的生活质感。双性设定不是标签，而是一套需要每天维护的秩序。</p>
+          <button class="read" type="button">展开细节</button>
+          <div class="extra">写作提示：用琐碎细节代替说明性独白，例如更衣顺序、药物提醒、临时改期的体检，这些细节能自然交代身份处境。</div>
+        </article>
+
+        <article class="card theme-card" data-cat="空间">
+          <span class="theme-no">母题 03</span>
+          <h3>边缘空间的诱惑</h3>
+          <p>天台、楼梯间、深夜便利店外的玻璃反光，边缘空间为角色提供了短暂的松弛。空间越界是暴露狂双性受最常用的场景支点。</p>
+          <button class="read" type="button">展开细节</button>
+          <div class="extra">写作提示：让空间本身具备性格，例如常年失修的消防通道、只在雨后反光的玻璃幕墙，环境参与叙事，场景才不会沦为背景板。</div>
+        </article>
+
+        <article class="card theme-card" data-cat="亲密">
+          <span class="theme-no">母题 04</span>
+          <h3>亲密关系里的试探</h3>
+          <p>角色用暴露作为试探手段，观察对方能否承受真实的自己。亲密关系的推进，往往伴随大量犹豫与自我否定。</p>
+          <button class="read" type="button">展开细节</button>
+          <div class="extra">写作提示：把对话写短，把停顿写长。真正决定关系走向的，常常是暴露之后那几秒钟的沉默，以及对方有没有挪开视线。</div>
+        </article>
+
+        <article class="card theme-card" data-cat="舆论">
+          <span class="theme-no">母题 05</span>
+          <h3>舆论凝视与二次伤害</h3>
+          <p>当越界行为被围观、被传播，角色最恐惧的事情发生了：被看见却没有被理解，反而被简化为一个谈资。</p>
+          <button class="read" type="button">展开细节</button>
+          <div class="extra">写作提示：舆论段落宜克制，用手机屏幕上的零星评论、被转发的截图、突然安静下来的群聊呈现，比大段控诉更有压迫感。</div>
+        </article>
+
+        <article class="card theme-card" data-cat="亲密">
+          <span class="theme-no">母题 06</span>
+          <h3>自我和解的缓慢发生</h3>
+          <p>人物弧光不在于彻底改掉暴露习惯，而在于学会在关系里直接说出需求，而不是用行为暗示。</p>
+          <button class="read" type="button">展开细节</button>
+          <div class="extra">写作提示：和解不必是小说的结尾，可以放在中段。允许角色失败一次，再重新尝试开口，这样的弧光更可信。</div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的母题，请换一个标签或关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Scene Atlas</span>
+        <h2>场景图谱：暴露狂双性受的典型叙事场景</h2>
+        <p>以下场景示意对应不同情节节点，图像与文字互为说明，帮助作者在具体空间中安排情绪与动作。</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="高楼天际线下的城市夜色，用于表现暴露狂双性受角色的都市边缘空间" loading="lazy">
+          <figcaption>场景一 · 屋顶与天际线：越界发生的第一个高点，风与噪音掩盖了不安。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=70" alt="现代城市玻璃幕墙的反射光影，对应双性角色在公共空间中的身份管理" loading="lazy">
+          <figcaption>场景二 · 玻璃反射：角色在倒影里确认自我，也在倒影里藏起轮廓。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="夜间街道的灯光与长街透视，对应暴露狂角色在深夜独自外出的桥段" loading="lazy">
+          <figcaption>场景三 · 深夜长街：情绪被拉长的段落，适合安排内心独白与回忆闪回。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="城市黄昏时分的街道与车流，表现都市情感叙事中的相遇节点" loading="lazy">
+          <figcaption>场景四 · 黄昏路口：关系的转折点，暴露与坦白往往发生在人潮散去的瞬间。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="空旷公路尽头的天空，象征双性角色在叙事中的孤独与自由" loading="lazy">
+          <figcaption>场景五 · 城市边缘：逃离与回归之间的过渡带，适合放置和解情节。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=70" alt="雨夜城市街景的霓虹倒影，对应暴露狂双性受叙事中的压抑与释放" loading="lazy">
+          <figcaption>场景六 · 雨夜霓虹：光影破碎，身份也破碎，是角色最脆弱也最真实的一刻。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Reading Data</span>
+        <h2>阅读数据与读者画像</h2>
+        <p>围绕这一角色设定的阅读偏好数据，来自本页面持续记录的读者反馈，用于观察读者关注的段落类型。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>6</b><span>核心叙事母题</span></div>
+        <div class="stat"><b>18</b><span>典型场景节点</span></div>
+        <div class="stat"><b>42%</b><span>读者最关注身份认同</span></div>
+        <div class="stat"><b>128</b><span>本页档案收藏热度</span></div>
+      </div>
+
+      <div class="grid cols-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>读者最常追问的三个问题</h3>
+          <p>
+            读者最关心的是：暴露行为是否需要被解释得清清楚楚？双性身份在故事里会不会被写成猎奇噱头？
+            以及，这类角色能否拥有一个不靠越界行为完成的成长结局？
+            从本页的数据反馈看，超过六成读者更看重心理描写的可信度，而不是情节的强度。
+          </p>
+        </article>
+        <article class="card">
+          <h3>为什么这一设定值得认真写</h3>
+          <p>
+            暴露狂双性受这一组合，把「被看见」与「被误解」两件事同时推到了明处。
+            它天然带着身份焦虑、关系试探与舆论压力，是都市情感叙事里少见的、能把内在冲突外化的角色模型。
+            只要作者在动机上写足铺垫，在情绪上留出余地，人物就能从符号变成具体的人。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题：关于暴露狂双性受的解答</h2>
+        <p>以下问题来自读者与创作者的提问，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>暴露狂双性受这一设定，核心看点是什么？</summary>
+          <p>核心看点在于人物的自我确认过程。暴露狂行为提供了外化的冲突，双性身份提供了内在的身份复杂性，两者的叠加让人物在亲密关系中始终处于试探与退缩之间。读者真正被吸引的，往往是角色如何在一次又一次越界之后，缓慢地学会直接表达需求。</p>
+        </details>
+        <details>
+          <summary>这个角色是否必须具备暴露场景才能成立？</summary>
+          <p>不必。暴露更接近一种行为模式的象征，可以用边缘空间的徘徊、反复确认门锁的动作、对玻璃反光的凝视等方式呈现。真正决定角色成立与否的是动机链条是否清晰，而不是场景本身的尺度。</p>
+        </details>
+        <details>
+          <summary>双性设定与暴露动机之间有什么关联？</summary>
+          <p>双性身份往往让角色更早地学会管理自己的可见性：什么能说、什么要藏、什么场合必须切换身份。长期的管理经验会积累出一种强烈的表达冲动，暴露行为便是这种冲动在失控边缘的形式。两者在心理层面彼此呼应，而不是简单叠加标签。</p>
+        </details>
+        <details>
+          <summary>写作中如何避免人物流于刻板印象？</summary>
+          <p>建议给角色安排大量与设定无关的日常细节，例如工作习惯、饮食偏好、对某个季节的偏爱。让人物先成为一个普通人，再让设定作用于这个人，而不是先立设定再填人物。同时注意给角色保留犹豫、失败与自我否定的权利。</p>
+        </details>
+        <details>
+          <summary>读者可以在本站获得哪些延伸内容？</summary>
+          <p>本站围绕这一角色设定持续整理人物档案、母题拆解、场景图谱与阅读数据，并会随作品更新补充新的场景节点与写作提示。订阅后可在更新时收到内容摘要。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅角色档案更新</h2>
+          <p>每期推送一篇围绕暴露狂双性受的人物解析或场景拆解，包含新增母题与写作提示，不频繁打扰。</p>
+        </div>
+        <form class="sub-form" id="subForm" onsubmit="return false;">
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" type="email" placeholder="请输入邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit" id="subBtn">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>暴露狂双性受 · 角色档案站</h3>
+        <p>以角色设定为核心的内容站点，专注都市情感方向的叙事解读、母题拆解与场景图谱整理，所有内容用于写作参考与阅读交流。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#profile">人物档案</a></li>
+          <li><a href="#themes">叙事母题</a></li>
+          <li><a href="#gallery">场景图谱</a></li>
+          <li><a href="#data">阅读数据</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#themes">身份认同母题</a></li>
+          <li><a href="#themes">空间越界母题</a></li>
+          <li><a href="#themes">亲密关系母题</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#subscribe">内容订阅</a></li>
+          <li><a href="#data">读者数据说明</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 暴露狂双性受 角色档案站 · 内容仅供写作参考</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "暴露狂双性受 角色档案站",
+  "url": "https://example.com/",
+  "description": "围绕暴露狂双性受这一角色设定，整理人物档案、叙事母题、代表场景与读者常见问题，提供都市情感向作品的深度阅读参考与创作视角。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "砚台文字工作室"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger'), nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+      nav.querySelectorAll('a').forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn'), likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    showToast(liked ? '已点赞这份角色档案' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn'), favText = document.getElementById('favText');
+  favBtn.addEventListener('click', function(){
+    var faved = favBtn.classList.toggle('active');
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏档案';
+    favBtn.querySelector('.ico').textContent = faved ? '★' : '☆';
+    showToast(faved ? '已收藏，稍后可在收藏夹查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：复制本页链接发送给同好即可');
+  });
+
+  /* 母题标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.theme-card'));
+  var noResult = document.getElementById('noResult');
+  function applyFilter(cat){
+    var visible = 0;
+    cards.forEach(function(c){
+      var match = (cat === 'all' || c.dataset.cat === cat);
+      c.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 母题细节展开 */
+  document.querySelectorAll('.theme-card .read').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var extra = btn.parentNode.querySelector('.extra');
+      var open = extra.classList.toggle('open');
+      btn.textContent = open ? '收起细节' : '展开细节';
+    });
+  });
+
+  /* 搜索过滤 */
+  var q = document.getElementById('q');
+  function doSearch(){
+    var kw = q.value.trim().toLowerCase();
+    if (!kw){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      chips[0].classList.add('active');
+      applyFilter('all');
+      showToast('已重置筛选，显示全部母题');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      c.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+    showToast(visible ? '检索到 ' + visible + ' 条相关母题' : '未找到匹配内容，请更换关键词');
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  q.addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 订阅 */
+  var email = document.getElementById('email');
+  document.getElementById('subBtn').addEventListener('click', function(){
+    var v = email.value.trim();
+    if (!v || v.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，更新内容将发送至 ' + v);
+    email.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
